@@ -1,0 +1,40 @@
+<?php
+/**
+ * config.php — Application Configuration
+ * ProjectPortfolio | Instructor Engagement Platform
+ */
+
+// ─── Environment ────────────────────────────────────────────────────────────
+define('APP_NAME',    'ProjectPortfolio');
+define('APP_VERSION', '1.0.0');
+define('APP_ENV',     'development'); // 'development' | 'production'
+define('BASE_URL',    'http://localhost/ProjectPortfolio');
+
+// ─── Database ────────────────────────────────────────────────────────────────
+define('DB_HOST',     'localhost');
+define('DB_NAME',     'project_portfolio');
+define('DB_USER',     'root');
+define('DB_PASS',     '');
+define('DB_CHARSET',  'utf8mb4');
+
+// ─── Session ─────────────────────────────────────────────────────────────────
+define('SESSION_LIFETIME', 3600); // 1 hour
+
+// ─── Java / Spring Integration (future) ─────────────────────────────────────
+// When your Spring REST API is ready, set its base URL here
+define('SPRING_API_URL',  '');       // e.g. 'http://localhost:8080/api'
+define('SPRING_API_KEY',  '');       // shared secret / bearer token
+
+// ─── JavaFX Launcher Config ──────────────────────────────────────────────────
+// Path or protocol for launching the desktop app from the web layer
+define('JAVAFX_LAUNCHER_PROTOCOL', 'projectlauncher://');
+
+// ─── Error Reporting ─────────────────────────────────────────────────────────
+if (APP_ENV === 'development') {
+    error_reporting(E_ALL);
+    ini_set('display_errors', 1);
+} else {
+    error_reporting(0);
+    ini_set('display_errors', 0);
+}
+?>
