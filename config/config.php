@@ -5,10 +5,10 @@
  */
 
 // ─── Environment ────────────────────────────────────────────────────────────
-define('APP_NAME',    'ProjectPortfolio');
+define('APP_NAME', 'InstructorEngagementPlatform');
 define('APP_VERSION', '1.0.0');
 define('APP_ENV',     'development'); // 'development' | 'production'
-define('BASE_URL',    'http://localhost/ProjectPortfolio');
+define('BASE_URL',    'http://localhost/InstructorEngagementPlatform');
 
 // ─── Database ────────────────────────────────────────────────────────────────
 define('DB_HOST',     'localhost');

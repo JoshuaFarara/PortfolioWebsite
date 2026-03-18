@@ -1,0 +1,13 @@
+# ── Database scripts with real student data ──────────────
+database/02_seed.sql
+
+# ── Environment / config with credentials ────────────────
+config/config.php
+
+# ── OS junk ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editor files ─────────────────────────────────────────
+.vscode/
+*.log

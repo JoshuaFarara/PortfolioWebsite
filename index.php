@@ -1,6 +1,6 @@
 <?php
 /**
- * ProjectPortfolio — Entry Point Router
+ * IEP — Entry Point Router
  * Instructor Engagement Platform
  */
 
