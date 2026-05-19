@@ -8,7 +8,10 @@
 define('APP_NAME', 'InstructorEngagementPlatform');
 define('APP_VERSION', '1.0.0');
 define('APP_ENV',     'development'); // 'development' | 'production'
-define('BASE_URL',    'http://localhost/InstructorEngagementPlatform');
+$_base_proto = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+$_base_path  = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
+define('BASE_URL', $_base_proto . '://' . $_SERVER['HTTP_HOST'] . $_base_path);
+unset($_base_proto, $_base_path);
 
 // ─── Database ────────────────────────────────────────────────────────────────
 define('DB_HOST',     'localhost');
